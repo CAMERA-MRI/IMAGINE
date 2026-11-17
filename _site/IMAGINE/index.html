@@ -9,7 +9,7 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   
   <!-- FontAwesome Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
@@ -72,7 +72,6 @@
   <main class="main-wrapper">
     <section class="hero-block-section">
   <div class="hero-text-content">
-    <span class="hero-badge"><i class="fa-solid fa-star"></i> Open Science MRI</span>
     <h1 class="hero-title">IMAGINE: Imaging Without Borders</h1>
     <p class="hero-para">Building a low-cost, open-source low-field preclinical MR scanner to sustainably democratize diagnostic imaging and biomedical training across the globe.</p>
     
@@ -120,12 +119,12 @@
   </div>
 </section>
 
-<section class="main-info-text-card" style="background-color: var(--color-beige-card); padding: 3rem; border-radius: var(--border-radius-md); border: 1px solid var(--color-border); margin-bottom: 2rem;">
-  <h2 style="color: var(--color-emerald-deep); margin-bottom: 1.5rem; font-family: var(--font-family-title);"><i class="fa-solid fa-circle-info"></i> Project Philosophy</h2>
-  <p style="color: var(--color-text-dark); font-size: 1.05rem; margin-bottom: 1.2rem;">
+<section class="main-info-text-card" style="background-color: var(--color-beige-card); padding: 2.5rem 3rem; border-radius: var(--border-radius-md); border: 1px solid var(--color-border); margin-bottom: 2rem;">
+  <h2 style="color: var(--color-slate-900); margin-bottom: 1.25rem; font-family: var(--font-family-title); font-size: 1.6rem; font-weight: 600;"><i class="fa-solid fa-circle-info" style="color: var(--color-emerald-light); margin-right: 0.5rem;"></i> Project Philosophy</h2>
+  <p style="color: var(--color-slate-700); font-size: 1rem; line-height: 1.65; margin-bottom: 1rem;">
     Over 70% of the world's population lacks access to clinical magnetic resonance imaging (MRI) systems. Standard clinical systems are highly expensive, heavy, require liquid helium cooling, and need massive infrastructure to run. The <strong>IMAGINE</strong> project, a training initiative of the <strong>Consortium for Advancement of MRI Education and Research in Africa (CAMERA)</strong>, addresses this disparity.
   </p>
-  <p style="color: var(--color-text-dark); font-size: 1.05rem; margin-bottom: 1.2rem;">
+  <p style="color: var(--color-slate-700); font-size: 1rem; line-height: 1.65; margin-bottom: 0;">
     Our goal is to design preclinical scanners that embody ease of use, safety, and adaptability. We implement RAD-AID’s <strong>Teach-Try-Use</strong> strategy, providing engineers, physicists, and clinicians with design thinking competencies to build, maintain, and adapt their own scanners locally.
   </p>
 </section>
@@ -179,38 +178,6 @@
     </div>
   </div>
 </footer>
-
-<!-- Subtle Floating Badge (Site Under Construction) -->
-<aside class="under-construction-banner" id="under-construction-bar" aria-label="Under construction notice">
-  <div class="construction-content">
-    <span class="construction-pulse-dot" aria-hidden="true"></span>
-    <span class="construction-text"><strong>Work in Progress:</strong> Details & CAD may update.</span>
-  </div>
-  <button class="construction-dismiss-btn" onclick="dismissConstructionBanner()" aria-label="Dismiss notice">
-    <i class="fa-solid fa-xmark"></i>
-  </button>
-</aside>
-<script>
-  (function() {
-    try {
-      if (sessionStorage.getItem('hideConstructionNotice') === 'true') {
-        var bar = document.getElementById('under-construction-bar');
-        if (bar) bar.style.display = 'none';
-      }
-    } catch(e) {}
-  })();
-  function dismissConstructionBanner() {
-    var bar = document.getElementById('under-construction-bar');
-    if (bar) {
-      bar.style.opacity = '0';
-      bar.style.transform = 'translateY(10px)';
-      setTimeout(function() { bar.style.display = 'none'; }, 200);
-    }
-    try {
-      sessionStorage.setItem('hideConstructionNotice', 'true');
-    } catch(e) {}
-  }
-</script>
 
 
 

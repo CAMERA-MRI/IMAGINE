@@ -9,7 +9,7 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   
   <!-- FontAwesome Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
@@ -262,38 +262,6 @@
     </div>
   </div>
 </footer>
-
-<!-- Subtle Floating Badge (Site Under Construction) -->
-<aside class="under-construction-banner" id="under-construction-bar" aria-label="Under construction notice">
-  <div class="construction-content">
-    <span class="construction-pulse-dot" aria-hidden="true"></span>
-    <span class="construction-text"><strong>Work in Progress:</strong> Details & CAD may update.</span>
-  </div>
-  <button class="construction-dismiss-btn" onclick="dismissConstructionBanner()" aria-label="Dismiss notice">
-    <i class="fa-solid fa-xmark"></i>
-  </button>
-</aside>
-<script>
-  (function() {
-    try {
-      if (sessionStorage.getItem('hideConstructionNotice') === 'true') {
-        var bar = document.getElementById('under-construction-bar');
-        if (bar) bar.style.display = 'none';
-      }
-    } catch(e) {}
-  })();
-  function dismissConstructionBanner() {
-    var bar = document.getElementById('under-construction-bar');
-    if (bar) {
-      bar.style.opacity = '0';
-      bar.style.transform = 'translateY(10px)';
-      setTimeout(function() { bar.style.display = 'none'; }, 200);
-    }
-    try {
-      sessionStorage.setItem('hideConstructionNotice', 'true');
-    } catch(e) {}
-  }
-</script>
 
 
 

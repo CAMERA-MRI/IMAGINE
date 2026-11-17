@@ -45,35 +45,3 @@
   </div>
 </footer>
 
-<!-- Subtle Floating Badge (Site Under Construction) -->
-<aside class="under-construction-banner" id="under-construction-bar" aria-label="Under construction notice">
-  <div class="construction-content">
-    <span class="construction-pulse-dot" aria-hidden="true"></span>
-    <span class="construction-text"><strong>Work in Progress:</strong> Details & CAD may update.</span>
-  </div>
-  <button class="construction-dismiss-btn" onclick="dismissConstructionBanner()" aria-label="Dismiss notice">
-    <i class="fa-solid fa-xmark"></i>
-  </button>
-</aside>
-<script>
-  (function() {
-    try {
-      if (sessionStorage.getItem('hideConstructionNotice') === 'true') {
-        var bar = document.getElementById('under-construction-bar');
-        if (bar) bar.style.display = 'none';
-      }
-    } catch(e) {}
-  })();
-  function dismissConstructionBanner() {
-    var bar = document.getElementById('under-construction-bar');
-    if (bar) {
-      bar.style.opacity = '0';
-      bar.style.transform = 'translateY(10px)';
-      setTimeout(function() { bar.style.display = 'none'; }, 200);
-    }
-    try {
-      sessionStorage.setItem('hideConstructionNotice', 'true');
-    } catch(e) {}
-  }
-</script>
-

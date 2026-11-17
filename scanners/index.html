@@ -14,7 +14,7 @@ description: "Select an open-source MRI scanner design to explore CAD models, pa
     <!-- ERNIE Card -->
     <div class="scanner-landing-card">
       <div class="card-visual-cover">
-        <i class="fa-solid fa-graduation-cap"></i>
+        <img src="{{ site.baseurl }}/images/robot_setup.png" alt="ERNIE 3-Axis Field Mapping Robot" class="scanner-cover-img">
       </div>
       <div class="card-body">
         <span class="scanner-tag">Educational / Low-Cost</span>
@@ -29,7 +29,7 @@ description: "Select an open-source MRI scanner design to explore CAD models, pa
     <!-- IMAGINE Card -->
     <div class="scanner-landing-card">
       <div class="card-visual-cover">
-        <i class="fa-solid fa-vial"></i>
+        <img src="{{ site.baseurl }}/images/imagine_magnet_assembly.png" alt="IMAGINE 120mm Halbach Magnet Assembly" class="scanner-cover-img">
       </div>
       <div class="card-body">
         <span class="scanner-tag">Preclinical / Research</span>
@@ -56,23 +56,23 @@ description: "Select an open-source MRI scanner design to explore CAD models, pa
     <div class="compliance-summary-score-cards" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin-bottom: 2rem;">
       <div class="compliance-summary-card" style="background: var(--color-white); border: 1px solid var(--color-border); border-radius: var(--border-radius-md); padding: 1.25rem 1.5rem; display: flex; align-items: center; justify-content: space-between; box-shadow: var(--shadow-sm);">
         <div>
-          <span style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; color: var(--color-emerald-deep); display: block;">ERNIE Scanner</span>
+          <span style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; color: var(--color-slate-900); display: block;">ERNIE Scanner</span>
           <span style="font-size: 0.85rem; color: var(--color-text-light);">Educational MRI Kit</span>
         </div>
-        <div style="background-color: var(--color-emerald-deep); color: #fff; padding: 0.5rem 1.2rem; border-radius: var(--border-radius-sm); border: 1.5px solid var(--color-gold); text-align: center;">
-          <span style="font-size: 0.65rem; text-transform: uppercase; font-weight: 700; color: var(--color-gold); display: block;">OSI² Score</span>
-          <span style="font-size: 1.3rem; font-weight: 800; font-family: var(--font-family-title);">{{ ernie_score }} / {{ ernie_total }}</span>
+        <div style="background-color: var(--color-slate-900); color: #fff; padding: 0.5rem 1.2rem; border-radius: var(--border-radius-sm); border: 1px solid var(--color-slate-700); text-align: center;">
+          <span style="font-size: 0.65rem; text-transform: uppercase; font-weight: 600; color: var(--color-slate-400); display: block;">OSI² Score</span>
+          <span style="font-size: 1.2rem; font-weight: 700; font-family: var(--font-family-mono); color: #fff;">{{ ernie_score }} / {{ ernie_total }}</span>
         </div>
       </div>
 
       <div class="compliance-summary-card" style="background: var(--color-white); border: 1px solid var(--color-border); border-radius: var(--border-radius-md); padding: 1.25rem 1.5rem; display: flex; align-items: center; justify-content: space-between; box-shadow: var(--shadow-sm);">
         <div>
-          <span style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; color: var(--color-emerald-deep); display: block;">IMAGINE Scanner</span>
+          <span style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; color: var(--color-slate-900); display: block;">IMAGINE Scanner</span>
           <span style="font-size: 0.85rem; color: var(--color-text-light);">Preclinical Research System</span>
         </div>
-        <div style="background-color: var(--color-emerald-deep); color: #fff; padding: 0.5rem 1.2rem; border-radius: var(--border-radius-sm); border: 1.5px solid var(--color-gold); text-align: center;">
-          <span style="font-size: 0.65rem; text-transform: uppercase; font-weight: 700; color: var(--color-gold); display: block;">OSI² Score</span>
-          <span style="font-size: 1.3rem; font-weight: 800; font-family: var(--font-family-title);">{{ imagine_score }} / {{ imagine_total }}</span>
+        <div style="background-color: var(--color-slate-900); color: #fff; padding: 0.5rem 1.2rem; border-radius: var(--border-radius-sm); border: 1px solid var(--color-slate-700); text-align: center;">
+          <span style="font-size: 0.65rem; text-transform: uppercase; font-weight: 600; color: var(--color-slate-400); display: block;">OSI² Score</span>
+          <span style="font-size: 1.2rem; font-weight: 700; font-family: var(--font-family-mono); color: #fff;">{{ imagine_score }} / {{ imagine_total }}</span>
         </div>
       </div>
     </div>
@@ -82,14 +82,14 @@ description: "Select an open-source MRI scanner design to explore CAD models, pa
       <table class="compliance-compare-table" style="width: 100%; border-collapse: collapse; text-align: left;">
         <thead>
           <tr style="border-bottom: 2px solid var(--color-border);">
-            <th style="padding: 1rem; color: var(--color-emerald-deep); font-weight: 700; font-family: var(--font-family-title);">OSII Standard Criteria</th>
-            <th style="padding: 1rem; color: var(--color-emerald-deep); font-weight: 700; font-family: var(--font-family-title); text-align: center; width: 40%;">
+            <th style="padding: 1rem; color: var(--color-slate-900); font-weight: 700; font-family: var(--font-family-title);">OSII Standard Criteria</th>
+            <th style="padding: 1rem; color: var(--color-slate-900); font-weight: 700; font-family: var(--font-family-title); text-align: center; width: 40%;">
               ERNIE Scanner
-              <span style="display: block; font-size: 0.8rem; font-weight: 600; color: var(--color-gold-dark); margin-top: 0.2rem;">Score: {{ ernie_score }} / {{ ernie_total }}</span>
+              <span style="display: block; font-size: 0.8rem; font-weight: 600; color: var(--color-emerald-light); margin-top: 0.2rem;">Score: {{ ernie_score }} / {{ ernie_total }}</span>
             </th>
-            <th style="padding: 1rem; color: var(--color-emerald-deep); font-weight: 700; font-family: var(--font-family-title); text-align: center; width: 40%;">
+            <th style="padding: 1rem; color: var(--color-slate-900); font-weight: 700; font-family: var(--font-family-title); text-align: center; width: 40%;">
               IMAGINE Preclinical
-              <span style="display: block; font-size: 0.8rem; font-weight: 600; color: var(--color-gold-dark); margin-top: 0.2rem;">Score: {{ imagine_score }} / {{ imagine_total }}</span>
+              <span style="display: block; font-size: 0.8rem; font-weight: 600; color: var(--color-emerald-light); margin-top: 0.2rem;">Score: {{ imagine_score }} / {{ imagine_total }}</span>
             </th>
           </tr>
         </thead>
