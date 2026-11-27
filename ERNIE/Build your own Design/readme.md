@@ -239,3 +239,232 @@ Beyond mechanical assembly and field characterization, integration of the requir
 |------------|------:|
 | **Grand Total Estimate** | **$10,516.12** |
 
+
+---
+
+# 🖼️ Gradient System and Electronics Required for Image Generation
+
+Following the successful assembly of the magnet, magnetic field mapping, and MR signal acquisition, the next stage of ERNIE development involves the integration of the gradient system to enable spatial encoding and MRI image generation.
+
+The IMAGINE/ERNIE scanner developed at the Canadian site uses the open-source [FHDO Gradient Power Amplifier (GPA-FHDO)](https://github.com/menkueclab/GPA-FHDO). The amplifier follows the original FHDO design, with selected components modified or substituted to meet the requirements of the IMAGINE/ERNIE scanner. These changes are reflected in the updated Bill of Materials (BOM) provided below.
+
+For detailed information on the original amplifier design, fabrication, assembly, operation, and testing procedures, please refer to the [GPA-FHDO GitHub repository](https://github.com/menkueclab/GPA-FHDO) and the [official GPA-FHDO documentation](https://gpa-fhdo.readthedocs.io/en/latest/).
+
+The following Bill of Materials (BOM) includes the components required for the fabrication and assembly of the Gradient Power Amplifier (FHDO-GPA), gradient coils, gradient filter circuits, associated electronics, and imaging phantoms, as well as the equipment required for amplifier assembly, testing, and characterization.
+
+All costs listed in the following sections are in Canadian dollars (CAD).
+
+---
+
+# ⚡ Gradient Power Amplifier (FHDO-GPA)
+
+## Active Components and Accessories
+
+| No. | Part | Part Number | PCB Reference / Notes | Qty. | Total Cost (CAD) | 3D Printed | Added to Assembly | Disassembled |
+|:---:|-------|-------------|-------|:---:|:----------------:|:----------:|:----------------:|:------------:|
+| 1 | [4-channel 16-bit ADC](https://www.digikey.ca/en/products/detail/texas-instruments/ADS8684IDBTR/5012064) | ADS8684IDBTR | U5 | 1 | **$23.11** | ❌ | ☐ | ☐ |
+| 2 | [RJ45 Connector](https://www.digikey.ca/en/products/detail/amphenol-cs-fci/54602-908LF/1001360) | 609-146-ND | X4 | 2 | **$2.28** | ❌ | ☐ | ☐ |
+| 3 | [Inverter](https://www.digikey.ca/en/products/detail/onsemi/MC74VHC1G04DBVT1G/10064694) | MC74HC1G04DTT1GOSCT-ND | U20 | 1 | **$0.16** | ❌ | ☐ | ☐ |
+| 4 | [Power Supply Connector](https://www.digikey.ca/en/products/detail/molex/0039301102/930336) | WM 21 367-ND | VCC | 1 | **$7.52** | ❌ | ☐ | ☐ |
+| 5 | [Power Supply Connector Plug](https://www.digikey.ca/en/products/detail/molex/0039012100/61385) | WM-37-04-ND | — | 1 | **$0.69** | ❌ | ☐ | ☐ |
+| 6 | [12 V Voltage Regulator](https://www.digikey.ca/en/products/detail/stmicroelectronics/L78L12ABD-TR/1038284) | 497-7767-1-ND | U7 | 1 | **$0.47** | ❌ | ☐ | ☐ |
+| 7 | [5 V Voltage Regulator](https://www.digikey.ca/en/products/detail/stmicroelectronics/L78M05CV/634721) | 497-2957-5-ND | U21 | 1 | **$1.61** | ❌ | ☐ | ☐ |
+| 8 | [Heatsink](https://www.digikey.ca/en/products/detail/boyd-laconia-llc/530102B00150G/1216352) | HS-343-ND | U100, U101, U102, U103 | 4 | **$33.48** | ❌ | ☐ | ☐ |
+| 9 | [2.5 V Voltage Reference](https://www.digikey.ca/en/products/detail/texas-instruments/REF5025AIDR/1900163) | 296-39165-1-ND | U22 | 1 | **$6.84** | ❌ | ☐ | ☐ |
+| 10 | [Power Operational Amplifier (OPA549)](https://www.digikey.ca/en/products/detail/texas-instruments/OPA549T/307860) | OPA549T-ND | U8, U9, U11, U12, U17, U18, U23, U24 | 8 | **$430.80** | ❌ | ☐ | ☐ |
+| 11 | [Gradient Coil Output Connector](https://www.digikey.ca/en/products/detail/molex/0026013115/4119889) | WM-13112 | GPA output to gradient coils | 4 | **$9.36** | ❌ | ☐ | ☐ |
+| 12 | [Gradient Coil Connector Plug](https://www.digikey.ca/en/products/detail/molex/0039012040/61376) | WM 3701-ND | — | 4 | **$1.80** | ❌ | ☐ | ☐ |
+| 13 | [Hex Standoff](https://www.digikey.ca/en/products/detail/keystone-electronics/25522/1532195) | 36-25522-ND | PCB mounting | 4 | **$4.56** | ❌ | ☐ | ☐ |
+| 14 | [SPI Isolator (ADUM4150)](https://www.digikey.ca/en/products/detail/analog-devices-inc/ADUM4150BRIZ/5031784) | 505-ADUM4150BRIZ-ND | U2 | 1 | **$26.01** | ❌ | ☐ | ☐ |
+| 15 | [Hex Nut](https://www.digikey.ca/en/products/detail/w%C3%BCrth-elektronik/709940400/9488342) | 732-126-38-ND | — | 4 | **$0.64** | ❌ | ☐ | ☐ |
+| 16 | [Digital-to-Analog Converter (DAC80504RTER)](https://www.digikey.ca/en/products/detail/texas-instruments/DAC80504RTER/9658052) | 296-51043-1-ND | U6 | 1 | **$20.93** | ❌ | ☐ | ☐ |
+| 17 | [Heatsink Clip](https://www.digikey.ca/en/products/detail/boyd-laconia-llc/115000F00000G/1625727) | 115000F00000G-ND | — | 4 | **$3.24** | ❌ | ☐ | ☐ |
+| 18 | [Contact Pins](https://www.digikey.ca/en/products/detail/molex/0039000047/61454) | WM 2503-ND | — | 16 | **$3.63** | ❌ | ☐ | ☐ |
+| 19 | [Differential Operational Amplifier](https://www.digikey.ca/en/products/detail/texas-instruments/INA149AIDR/2795693) | 29630028-2-ND | U10, U13, U19, U25 | 4 | **$56.20** | ❌ | ☐ | ☐ |
+| 20 | [Blue LED (SMT 1206)](https://www.digikey.ca/en/products/detail/w%C3%BCrth-elektronik/150120BS75000/4489933) | 732-4989-2-ND - Tape | LED1 | 1 | **$0.23** | ❌ | ☐ | ☐ |
+
+**Subtotal:** **$633.56 CAD**
+
+---
+
+## Passive Components and Printed Circuit Board
+
+| No. | Part | Part Number | PCB Reference / Notes | Qty. | Total Cost (CAD) | 3D Printed | Added to Assembly | Disassembled |
+|:---:|-------|-------------|-------|:---:|:----------------:|:----------:|:----------------:|:------------:|
+| 1 | [1 nF Feedback Capacitor (0805)](https://www.digikey.ca/en/products/detail/kemet/C0805C102J5GALTU/2211672) | 399-14546-1-ND | C33, C34, C44, C43, C63, C64, C83, C84 | 10 | **$2.17** | ❌ | ☐ | ☐ |
+| 2 | [1 µF Capacitor (0805)](https://www.digikey.ca/en/products/detail/kemet/C0805C105J3RECAUTO/8646591) | 399-C0805C105J3RECAUTOTR-ND | C4, C8, C9, C36, C39, C46, C49, C66, C69, C86, C89, C21, C17, C26 | 14 | **$3.50** | ❌ | ☐ | ☐ |
+| 3 | [300 Ω Resistor (0805)](https://www.digikey.ca/en/products/detail/stackpole-electronics-inc/RNCF0805BTE300R/6239871) | 738-RNCF0805BTE300RTR-ND | R18 | 2 | **$0.26** | ❌ | ☐ | ☐ |
+| 4 | [5 kΩ Resistor](https://www.digikey.ca/en/products/detail/vpg-foil-resistors/Y40225K00000T9R/6027797) | 804-Y40225K00000T9RTR-ND | R37, R38 | 2 | **$38.24** | ❌ | ☐ | ☐ |
+| 5 | [50 kΩ Resistor](https://www.digikey.ca/en/products/detail/vishay-dale-thin-film/PLTT0805Z5002QGT5/2552100) | PLTT50.0KACT-ND | R36, R39 | 2 | **$15.72** | ❌ | ☐ | ☐ |
+| 6 | [0.22 µF Capacitor](https://www.digikey.ca/en/products/detail/kemet/C0805C224K5RACTU/754753) | 399-C0805C224K5RACTUTR-ND | C10 | 2 | **$0.56** | ❌ | ☐ | ☐ |
+| 7 | [22 µF Capacitor](https://www.digikey.ca/en/products/detail/holy-stone-enterprise-co-ltd/C0805B226M025T/16895038) | 4587-C0805B226M025TTR-ND | C18 | 2 | **$1.04** | ❌ | ☐ | ☐ |
+| 8 | [0.1 µF Capacitor](https://www.digikey.ca/en/products/detail/kemet/C0805C104K3RACTU/411167) | 399-C0805C104K3RACTUTR-ND | C42, C52, C72, C92; additional references to verify: C19, C31, C28, C32, C24 | 10 | **$1.50** | ❌ | ☐ | ☐ |
+| 9 | [100 µF Polarized Capacitor](https://www.digikey.ca/en/products/detail/nichicon/UCD1V101MCL6GS/2549719) | 153CLV-1010 (493-6420-1-ND) | C5, C6, C7 | 3 | **$1.95** | ❌ | ☐ | ☐ |
+| 10 | [MA03-1 Pin Header](https://www.digikey.ca/en/products/detail/adam-tech/PH2-08-UA/9830443) | 2057-PH2-08-UA-ND | SV2 | 1 | **$0.13** | ❌ | ☐ | ☐ |
+| 11 | [MA04-2 Pin Header](https://www.digikey.ca/en/products/detail/adam-tech/PH2-08-UA/9830443) | 2057-PH2-08-UA-ND | SV1, SV3, SV4 | 3 | **$0.39** | ❌ | ☐ | ☐ |
+| 12 | [10 kΩ Resistor (0805)](https://www.digikey.ca/en/products/detail/koa-speer-electronics-inc/RN73R2ATTD1002B10/10023060) | 2019-RN73R2ATTD1002B10TR-ND | R27, R69, R97 | 12 | **$6.25** | ❌ | ☐ | ☐ |
+| 13 | [10 kΩ Feedback Resistor (0805)](https://www.digikey.ca/en/products/detail/koa-speer-electronics-inc/RN73R2ATTD1002B10/10023060) | 2019-RN73R2ATTD1002B10TR-ND | R2, R3, R15, R16, R28, R29, R30, R36, R38, R40, R42, R43, R70, R71, R72, R98, R99, R100; R41?, R44?, R26?, R27?, R69?, R68?, R96?, R97? | 18 | **$9.38** | ❌ | ☐ | ☐ |
+| 14 | [10 nF Capacitor](https://www.digikey.ca/en/products/detail/kemet/C0805C103J3GECAUTO/8647361) | 399-C0805C103J3GECAUTOTR-ND | C45 | 1 | **$0.38** | ❌ | ☐ | ☐ |
+| 15 | [10 µF Capacitor](https://www.digikey.ca/en/products/detail/murata-electronics/GRM21BZ71E106KE15L/13904911) | 490-GRM21BZ71E106KE15LTR-ND | C37, C38, C40, C41, C47, C48, C50, C51, C67, C68, C70, C71, C87, C88, C90, C91, C5, C25, C7, C6 | 16 | **$3.17** | ❌ | ☐ | ☐ |
+| 16 | [150 pF Capacitor](https://www.digikey.ca/en/products/detail/kemet/C0805C151J2GACTU/2211941) | 399-C0805C151J2GACTUTR-ND | C35, C65, C85 | 4 | **$2.10** | ❌ | ☐ | ☐ |
+| 17 | [1 kΩ Resistor (0805)](https://www.digikey.ca/en/products/detail/stackpole-electronics-inc/RNCF0805TKY1K00/2269700) | RNCF0805TKY1K00TR-ND | R37, R39 | 2 | **$4.45** | ❌ | ☐ | ☐ |
+| 18 | [1 nF Capacitor](https://www.digikey.ca/en/products/detail/kemet/C0805C102J5GALTU/2211672) | 399-14546-1-ND | C1, C2, C3, C19, C28, C31, C32, C43, C44 | 9 | **$1.95** | ❌ | ☐ | ☐ |
+| 19 | [20 Ω Resistor](https://www.digikey.ca/en/products/detail/te-connectivity-passive-product/5-1625868-6/4033848) | A110380TR-ND | R1, R17, R20, R21 | 4 | **$2.16** | ❌ | ☐ | ☐ |
+| 20 | [0.2 Ω, 25 W Shunt Resistor (DPAK)](https://www.digikey.ca/en/products/detail/bourns-inc/PWR163S-25-R200FE/4699604) | MP725-0.20-FTR-ND | R35, R49, R77, R105 | 4 | **$44.29** | ❌ | ☐ | ☐ |
+| 21 | [22 kΩ Resistor (0805)](https://www.digikey.ca/en/products/detail/susumu/RG2012L-223-L-T05/3738069) | 408-1636-2-ND | R26, R68, R96 | 3 | **$14.33** | ❌ | ☐ | ☐ |
+| 22 | [3.3 kΩ Resistor (0805)](https://www.digikey.ca/en/products/detail/susumu/RG2012L-332-L-T05/3738064) | 408-1639-2-ND | R41, R44 | 1 | **$9.55** | ❌ | ☐ | ☐ |
+| 23 | [22 µF Capacitor (ELKO)](https://www.digikey.ca/en/products/detail/kemet/T495C226K025ATE275/9642245) | 399-18831-1-ND | C20, C22, C23, C30 | 4 | **$16.23** | ❌ | ☐ | ☐ |
+| 24 | [2 kΩ Resistor (0805)](https://www.digikey.ca/en/products/detail/stackpole-electronics-inc/RNCF0805BTC2K00/1709144) | 738-RNCF0805BTC2K00TR-ND | R31, R32, R33, R34, R45, R46, R47, R48, R73, R74, R75, R76, R101, R102, R103, R104 | 16 | **$2.06** | ❌ | ☐ | ☐ |
+| 25 | [5.1 kΩ Resistor (0805)](https://www.digikey.ca/en/products/detail/panasonic-industry/ERA-6AEB512V/1465766) | P5.1KDATR-ND | R23, R25, R65, R67, R93, R95 | 6 | **$0.83** | ❌ | ☐ | ☐ |
+| 26 | [51 kΩ Resistor (0805)](https://www.digikey.ca/en/products/detail/panasonic-industry/ERA-6AEB513V/1465790) | P51KDATR-ND | R22, R24, R64, R66, R92, R94 | 6 | **$0.91** | ❌ | ☐ | ☐ |
+| 27 | [FHDO-GPA Printed Circuit Board (JLCPCB)](https://jlcpcb.com/) | JLCPCB | PCB fabrication | 5 | **$59.52** | ❌ | ☐ | ☐ |
+
+**Subtotal:** **$243.02 CAD**
+
+> **Note:** Verify component values, part numbers, quantities, and PCB reference designators against the corresponding FHDO-GPA schematic and PCB revision before ordering and soldering the components.
+
+---
+
+# 🔗 Cables and Connectors
+
+| No. | Part | Part Number | Notes | Qty. | Total Cost (CAD) | 3D Printed | Added to Assembly | Disassembled |
+|:---:|-------|-------------|-------|:---:|:----------------:|:----------:|:----------------:|:------------:|
+| 1 | [Pin Headers](https://www.digikey.ca/en/products/detail/adam-tech/PH1-10-UA/9830653) | 2057-PH1-10-UA-ND | — | 6 | **$1.16** | ❌ | ☐ | ☐ |
+| 2 | [Kapton Tape](https://www.digikey.ca/en/products/detail/olimex-ltd/KAPTON-TAPE10MM/19204468) | 1188-KAPTON-TAPE10MM-ND | Electrical insulation | 3 | **$11.96** | ❌ | ☐ | ☐ |
+| 3 | [Splice Connector (18–22 AWG)](https://www.digikey.ca/en/products/detail/molex/0192030384/3187479) | WM13851-ND | Crimp connector | 10 | **$1.44** | ❌ | ☐ | ☐ |
+| 4 | [20 AWG Data Cable](https://www.digikey.ca/en/products/detail/igus/CF211-05-02-02/21280716) | 4903-CF211-05-02-02-DS-ND | Approximately 16 ft | 1 | **$149.51** | ❌ | ☐ | ☐ |
+| 5 | [Nylon-insulated Connectors (16–14 AWG)](https://www.digikey.ca/en/products/detail/mueller-electric-co/AI-50086N/17762643) | 314-AI-50086N-ND | — | 16 | **$2.88** | ❌ | ☐ | ☐ |
+| 6 | [4-circuit Barrier Strip Connector](https://www.digikey.ca/en/products/detail/molex/0387700104/362488) | WM5761-ND | 0.375 inch | 1 | **$9.30** | ❌ | ☐ | ☐ |
+| 7 | [2-position Spade Barrier Jumper](https://www.digikey.ca/en/products/detail/molex/0387236502/2424514) | WM4244-ND | — | 1 | **$0.60** | ❌ | ☐ | ☐ |
+
+**Subtotal:** **$176.85 CAD**
+
+---
+
+# 🔌 Gradient Filter Circuit
+
+The gradient filter circuit is used to reduce unwanted high-frequency interference from the gradient system during MR signal acquisition.
+
+| No. | Part | Part Number | Notes | Qty. | Total Cost (CAD) | 3D Printed | Added to Assembly | Disassembled |
+|:---:|-------|-------------|-------|:---:|:----------------:|:----------:|:----------------:|:------------:|
+| 1 | [Filter Inductor (CODACA CPER3231-101MC)](https://www.digikey.ca/en/products/detail/codaca/CPER3231-101MC/16516449) | 4044-CPER3231-101MC-ND | Inductor for gradient filter circuit | 3 | **$70.15** | ❌ | ☐ | ☐ |
+| 2 | [Filter Capacitor (Murata GCJ55DR7LV474KW01K)](https://www.digikey.ca/en/products/detail/murata-electronics/GCJ55DR7LV474KW01K/16821311) | 490-GCJ55DR7LV474KW01KTR-ND | Capacitor for gradient filter circuit | 6 | **$11.38** | ❌ | ☐ | ☐ |
+| 3 | [Filter Breadboard (Amazon)](https://www.amazon.ca/LampVPath-Prototype-Breadboard-Universal-Printed/dp/B07Y3NYX9C) | FILTER BOARD | Prototype PCB for gradient filter assembly | 2 | **$9.00** | ❌ | ☐ | ☐ |
+
+**Subtotal:** **$90.53 CAD**
+
+> **Note:** Confirm the required quantities of inductors, capacitors, and filter boards for all three gradient channels before purchasing.
+
+---
+
+# 🔋 Switching DC Power Supply for GPA
+
+| No. | Part | Part Number | Notes | Qty. | Total Cost (CAD) | 3D Printed | Added to Assembly | Disassembled |
+|:---:|-------|-------------|-------|:---:|:----------------:|:----------:|:----------------:|:------------:|
+| 1 | [Switching DC Power Supply (TekPower TP1560E)](https://kaito.us/products/tekpower-tp1560e-dc-adjustable-switching-power-supply-15v-60a-digital-display) | TekPower TP1560E | Adjustable DC power supply (15 V, 60 A) for the FHDO-GPA | 1 | **$623.09** | ❌ | ☐ | ☐ |
+
+**Subtotal:** **$623.09 CAD**
+
+---
+
+# 🧲 Gradient Coils and Mechanical Components
+
+The gradient system consists of three independently driven gradient coils (X, Y, and Z) that generate spatially varying magnetic fields required for MRI spatial encoding. The gradient coil formers are fabricated using 3D printing, and enamelled copper wires are wound along the corresponding coil paths.
+
+The following table lists the materials and components required for the fabrication and assembly of the gradient coils, RF coil holder, and gradient filter enclosure.
+
+The individual STL files for the X-, Y-, and Z-gradient coil formers can be accessed by clicking on the corresponding component names in the table below. All gradient coil CAD files are also available in the [Gradient Coil CAD Files folder](https://github.com/CAMERA-MRI/IMAGINE/tree/main/ERNIE/ERNIE_Gradient_System/ERNIE_%20Gradient_%20Coils/CAD%20files).
+
+| No. | Part | Material | Notes | Qty. | Total Cost (CAD) | 3D Printed | Added to Assembly | Disassembled |
+|:---:|-------|-------------|-------|:---:|:----------------:|:----------:|:----------------:|:------------:|
+| 1 | [X-gradient Coil Former](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/ERNIE_Gradient_System/ERNIE_%20Gradient_%20Coils/CAD%20files/X_gradient_coil_Ernie_August_10_2026_35mm_165mm.stl) | PLA Basic Filament (Light Green, Bambu Lab) | [Approximately **90.38 g PLA**](https://ca.store.bambulab.com/products/pla-basic-filament?variant=541209412732915753) | 1 | **$2.26** | ✅ | ☐ | ☐ |
+| 2 | [Y-gradient Coil Former](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/ERNIE_Gradient_System/ERNIE_%20Gradient_%20Coils/CAD%20files/Y_gradient_coil_Ernie_August_08_2026_38mm_167mm_Omega.stl) | PLA Basic Filament (Bambu Lab) | [Approximately **118.9 g PLA**](https://ca.store.bambulab.com/products/pla-basic-filament?variant=541209412732915753) | 1 | **$2.97** | ✅ | ☐ | ☐ |
+| 3 | [Z-gradient Coil Former](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/ERNIE_Gradient_System/ERNIE_%20Gradient_%20Coils/CAD%20files/Z_graient_ERNIE_August_17_2026.stl) | PLA Basic Filament (Bambu Lab) | [Approximately **99.7 g PLA**](https://ca.store.bambulab.com/products/pla-basic-filament?variant=541209412732915753) | 1 | **$2.50** | ✅ | ☐ | ☐ |
+| 4 | RF Coil Holder / RF Coil Base | PLA Basic Filament (Bambu Lab) | [Approximately **20.63 g PLA**](https://ca.store.bambulab.com/products/pla-basic-filament?variant=541209412732915753) | 1 | **$0.52** | ✅ | ☐ | ☐ |
+| 5 | Gradient Filter Casing | PLA Basic Filament (Bambu Lab) | [Approximately **118.9 g PLA**](https://ca.store.bambulab.com/products/pla-basic-filament?variant=541209412732915753) | 1 | **$2.97** | ✅ | ☐ | ☐ |
+| 6 | Gradient Filter Casing Cover | PLA Basic Filament (Bambu Lab) | [Approximately **61 g PLA**](https://ca.store.bambulab.com/products/pla-basic-filament?variant=541209412732915753) | 1 | **$1.53** | — | ☐ | ☐ |
+| 7 | X-gradient Coil Winding Wire | [Enamelled Copper Wire (Amazon)](https://a.co/d/07C41tNc) | Approximately **350 inches** | 1 | **$4.86** | ❌ | ☐ | ☐ |
+| 8 | Y-gradient Coil Winding Wire | [Enamelled Copper Wire (Amazon)](https://a.co/d/07C41tNc) | Approximately **350 inches** | 1 | **$4.86** | ❌ | ☐ | ☐ |
+| 9 | Z-gradient Coil Winding Wire | [Enamelled Copper Wire (Amazon)](https://a.co/d/07C41tNc) | Approximately **350 inches** | 1 | **$4.86** | ❌ | ☐ | ☐ |
+
+**Subtotal:** **$27.33 CAD**
+
+> **Note:** The estimated costs of the 3D-printed components are based on the amount of filament consumed during fabrication. The costs of the gradient coil winding wires are based on the approximate wire lengths required for each gradient coil.
+
+---
+
+# 🧪 Phantoms Required for MRI Image Generation
+
+Different imaging phantoms can be used to evaluate the performance of the assembled ERNIE low-field MRI scanner and demonstrate its imaging capabilities. These include 3D-printed cylindrical phantoms filled with olive oil and biological samples such as strawberries.
+
+| No. | Part | Material | Notes | Qty. | Total Cost (CAD) | 3D Printed | Added to Assembly | Disassembled |
+|:---:|-------|-------------|-------|:---:|:----------------:|:----------:|:----------------:|:------------:|
+| 1 | Cylindrical Phantom | [PLA Basic Filament (Bambu Lab)](https://ca.store.bambulab.com/products/pla-basic-filament?variant=541209412732915753) | Approximately **37.6 g PLA** | 1 | **$0.94** | ✅ | ☐ | ☐ |
+| 2 | Cylindrical Phantom with Two Cylindrical Compartments | [PLA Basic Filament (Bambu Lab)](https://ca.store.bambulab.com/products/pla-basic-filament?variant=541209412732915753) | Approximately **55.17 g PLA** | 1 | **$1.38** | ✅ | ☐ | ☐ |
+| 3 | Olive Oil for Cylindrical Phantom | [Gallo Extra Virgin Olive Oil (Walmart)](https://www.walmart.ca/en/ip/Gallo-Extra-Virgin-Olive-Oil-1L/876804?selectedSellerId=0&wl13=3094) | Approximately **54 mL** | 1 | **$0.70** | ❌ | ☐ | ☐ |
+| 4 | Olive Oil for Two-compartment Cylindrical Phantom | [Gallo Extra Virgin Olive Oil (Walmart)](https://www.walmart.ca/en/ip/Gallo-Extra-Virgin-Olive-Oil-1L/876804?selectedSellerId=0&wl13=3094) | Approximately **21 mL** | 1 | **$0.27** | ❌ | ☐ | ☐ |
+| 5 | Strawberry | Locally available supermarket | Biological sample for MRI imaging | 3 | **$1.00** | ❌ | ☐ | ☐ |
+
+**Subtotal:** **$4.29 CAD**
+
+---
+
+# 🔬 Gradient Power Amplifier Testing Equipment
+
+The following equipment is required for testing and characterizing the output current of the Gradient Power Amplifier (FHDO-GPA) before integrating it with the gradient coils.
+
+| No. | Equipment | Part Number / Model | Notes | Qty. | Total Cost (CAD) | Available | Returned to Box |
+|:---:|-----------|---------------------|-------|:---:|:----------------:|:---------:|:---------------:|
+| 1 | [Current Sensor (Cal Test Electronics)](https://www.digikey.com/en/products/detail/cal-test-electronics/CP6220-EU/5028258) | CP6220-EU-ND | Measurement and characterization of the GPA output current | 1 | **$865.64** | ☐ | ☐ |
+| 2 | [Arduino Mega 2560 (Amazon)](https://a.co/d/0icU8Mkl) | Arduino Mega 2560 | Microcontroller for GPA testing | 1 | **$70.00** | ☐ | ☐ |
+
+**Subtotal:** **$935.64 CAD**
+
+---
+
+# 🛠️ Soldering Equipment Required for FHDO-GPA Self-Assembly
+
+The following tools, equipment, and consumables are required for the manual soldering, assembly, inspection, and cleaning of the FHDO-GPA printed circuit board (PCB).
+
+| No. | Equipment | Part Number / Model | Notes | Qty. | Total Cost (CAD) | Available | Returned to Box |
+|:---:|-----------|---------------------|-------|:---:|:----------------:|:---------:|:---------------:|
+| 1 | [Soldering Station (Weller Soldering Iron)](https://a.co/d/08kxdTzG) | Weller | Already included in the signal generation section | 1 | **$0.00** | ☐ | ☐ |
+| 2 | [Soldering Tips (Amazon)](https://a.co/d/00r4TfBN) | — | Both conical and chisel soldering tips | 10 | **$63.40** | ☐ | ☐ |
+| 3 | [Soldering Flux (Chip Quik)](https://www.digikey.ca/en/products/detail/chip-quik-inc/SMD291NL/1160000) | SMD291NL | Flux for PCB component soldering | 2 | **$32.95** | ☐ | ☐ |
+| 4 | [Thin Leaded Solder Wire (Amazon)](https://a.co/d/01XRYspq) | — | Soldering small electronic components | 1 | **$24.26** | ☐ | ☐ |
+| 5 | [Thick Leaded Solder Wire (Amazon)](https://a.co/d/0fMXR8Hr) | — | Soldering larger components and connectors | 1 | **$20.37** | ☐ | ☐ |
+| 6 | [Solder Cleaning Equipment (SRA Soldering Products)](https://www.digikey.ca/en/products/detail/sra-soldering-products/AOREF98B/10709771) | AOREF98B | Cleaning soldering iron tips | 1 | **$8.48** | ☐ | ☐ |
+| 7 | [Isopropyl Alcohol (Amazon)](https://a.co/d/03NCBmEE) | — | Post-soldering PCB cleaning | 1 | **$20.00** | ☐ | ☐ |
+| 8 | [Brush (Acid or Flux Brush, Amazon)](https://a.co/d/08ZCUPU4) | — | Flux application and PCB cleaning | 1 | **$8.00** | ☐ | ☐ |
+| 9 | [Magnifier (Amazon)](https://a.co/d/0htuEpDs) | — | Inspection of electronic components and solder joints | 1 | **$40.00** | ☐ | ☐ |
+| 10 | [Soldering Heat Gun (Amazon)](https://a.co/d/01ONxOAg) | — | Surface-mount component soldering and rework | 1 | **$80.00** | ☐ | ☐ |
+
+**Subtotal:** **$297.46 CAD**
+
+> **Note:** The soldering station is already included in the laboratory equipment required for signal generation and is therefore not counted again in this subtotal. Appropriate ventilation, fume extraction, and personal protective equipment should be used during soldering and PCB assembly.
+
+---
+
+# 💰 Estimated Additional Cost for MRI Image Generation
+
+| Description | Total Cost (CAD) |
+|-------------|-----------------:|
+| FHDO-GPA Active Components and Accessories | $633.56 |
+| FHDO-GPA Passive Components and Printed Circuit Board | $243.02 |
+| Cables and Connectors | $176.85 |
+| Gradient Filter Circuit | $90.53 |
+| Switching DC Power Supply for GPA | $623.09 |
+| Gradient Coils and Mechanical Components | $27.33 |
+| Phantoms Required for MRI Image Generation | $4.29 |
+| **Subtotal – Components Required for MRI Image Generation** | **$1,798.67** |
+| Gradient Power Amplifier Testing Equipment | $935.64 |
+| Soldering Equipment Required for FHDO-GPA Self-Assembly | $297.46 |
+| **Subtotal – Testing and Soldering Equipment** | **$1,233.10** |
+| **Grand Total Estimate – Additional Cost for MRI Image Generation** | **$3,031.77** |
+
+> **Note:** The estimated costs are based on the listed component prices, material consumption, testing equipment, and soldering tools. Actual costs may vary depending on supplier availability, geographical location, shipping charges, and applicable taxes. The overall procurement cost may be reduced if the required testing and soldering equipment is already available at the assembly site. Supplier links, component specifications, and compatibility should be verified before ordering.
+
+---
+
+
+
