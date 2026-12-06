@@ -134,17 +134,18 @@ This document provides a comprehensive Bill of Materials (BOM) covering the comp
 **Subtotal:** **$20.53**
 
 ---
-## Works in Progress (Optional) ##
+## MR Signal Acquisition Using ERNIE
 
 <p style="text-align: justify;">
-  
-The current stage of ERNIE development focuses on the assembly and validation of the magnet and robotic components. Following assembly, the robot is used to perform magnetic field mapping of the scanner to characterize the field distribution.
+
+Following the successful assembly of the ERNIE magnet and the field-mapping robot, magnetic field mapping was performed to characterize the field distribution and assess the magnetic field homogeneity within the imaging volume.
 
 </p>
 
 <p style="text-align: justify;">
-  
-Beyond mechanical assembly and field characterization, integration of the required electronics and instrumentation enables the ERNIE toolkit to generate and acquire MRI signals. Using the equipment described in the preceding tables, signal acquisition was successfully demonstrated, with an example signal shown below.
+
+The radiofrequency (RF) system, associated electronics, and instrumentation were subsequently integrated into the ERNIE scanner, enabling successful MR signal acquisition. The components, tools, and equipment required to reproduce this setup are detailed in the Bill of Materials (BOM) below. An example of a successfully acquired MR signal using the ERNIE scanner is shown below.
+
 
 </p>
 
