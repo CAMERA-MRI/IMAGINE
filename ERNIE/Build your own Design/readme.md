@@ -136,8 +136,6 @@ This document provides a comprehensive Bill of Materials (BOM) covering the comp
 ---
 ## MR Signal Acquisition Using ERNIE
 
-## MR Signal Acquisition Using ERNIE
-
 Following the successful assembly of the ERNIE magnet and the field-mapping robot, magnetic field mapping was performed to characterize the field distribution and assess the magnetic field homogeneity within the imaging volume.
 
 The radiofrequency (RF) system, associated electronics, and instrumentation were subsequently integrated into the ERNIE scanner, enabling successful MR signal acquisition. The components, tools, and equipment required to reproduce this setup are detailed in the Bill of Materials (BOM) below.
