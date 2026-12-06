@@ -2,11 +2,10 @@
 ## Overview
 
 <p style="text-align: justify;">
-  This section includes;
-  
-  [Magnet](https://github.com/CAMERA-MRI/IMAGINE/tree/main/ERNIE/Build%20your%20own%20Design/Magnet) ,
-  [Robot](https://github.com/CAMERA-MRI/IMAGINE/tree/main/ERNIE/Build%20your%20own%20Design/Robot)
-  and List of parts, bill of materials required to assemble the magnet, robot and obtain a signal
+
+This section provides the design files, list of components, and Bill of Materials (BOM) required to assemble and operate the ERNIE educational low-field MRI scanner.
+
+It includes the [Magnet](https://github.com/CAMERA-MRI/IMAGINE/tree/main/ERNIE/Build%20your%20own%20Design/Magnet), [Field Mapping Robot](https://github.com/CAMERA-MRI/IMAGINE/tree/main/ERNIE/Build%20your%20own%20Design/Robot), and the hardware, electronics, tools, and equipment required for magnet assembly, magnetic field mapping, MR signal acquisition, and MRI image generation.
   <b> <b>
  <p align="center">
  <img width="608" height="334" alt="build your own design" src="https://github.com/user-attachments/assets/1eba65fe-7d8a-49f1-8202-14f803654b53" />
