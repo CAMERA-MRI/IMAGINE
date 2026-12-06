@@ -15,7 +15,7 @@ It includes the [Magnet](https://github.com/CAMERA-MRI/IMAGINE/tree/main/ERNIE/B
 
 # 📦 ERNIE Toolkit – Bill of Materials (BOM)
 
-This document contains the complete list of components, tools, and equipment required to assemble the **ERNIE educational low-field MRI toolkit**.
+This document provides a comprehensive Bill of Materials (BOM) covering the components, tools, and equipment required to build and operate the **ERNIE educational low-field MRI toolkit**. It includes the magnet, field mapping robot, radiofrequency (RF) system, gradient system, and associated electronics, along with the tools and equipment needed for assembly, testing, magnetic field mapping, MR signal acquisition, and MRI image generation.
 
 ---
 
