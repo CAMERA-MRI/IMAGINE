@@ -340,6 +340,29 @@ All costs listed in the following sections are in Canadian dollars (CAD).
 **Subtotal:** **$176.85 CAD**
 
 ---
+---
+
+# 🔗 Red Pitaya to FHDO-GPA Adapter Board
+
+The Red Pitaya to FHDO-GPA adapter board provides the interface between the Red Pitaya console and the Gradient Power Amplifier (FHDO-GPA). It facilitates reliable communication and signal conditioning between the two systems using Schmitt trigger buffers and the required connectors.
+
+The following table lists the components required for the fabrication and assembly of the adapter board.
+
+| No. | Part | Part Number | Notes | Qty. | Total Cost (CAD) | 3D Printed | Added to Assembly | Disassembled |
+|:---:|-------|-------------|-------|:---:|:----------------:|:----------:|:----------------:|:------------:|
+| 1 | [Custom PCB for Red Pitaya to FHDO-GPA Adapter (JLCPCB)](https://jlcpcb.com/user-center/orders/) | Custom PCB | Printed circuit board fabrication | 1 | **$24.50** | ❌ | ☐ | ☐ |
+| 2 | [Schmitt Trigger IC (Texas Instruments)](https://www.digikey.ca/en/products/detail/texas-instruments/SN74LVC1G17DBVR/389051) | SN74LVC1G17DBVR | Digital signal buffering and conditioning | 10 | **$10.60** | ❌ | ☐ | ☐ |
+| 3 | [IDC Female Extension Connector (Sullins)](https://www.digikey.ca/en/products/detail/sullins-connector-solutions/SFH11-PBPC-D13-ST-BK/1990091) | SFH11-PBPC-D13-ST-BK | Interface connector | 4 | **$7.64** | ❌ | ☐ | ☐ |
+| 4 | [Male Pin Header (WR-BHD, Würth Elektronik)](https://www.digikey.ca/en/products/detail/w%C3%BCrth-elektronik/61304011121/4846884) | 61304011121 | Board interface connector | 3 | **$6.03** | ❌ | ☐ | ☐ |
+| 5 | [Dual-Row Male Pin Header (Metz Connect)](https://www.digikey.ca/en/products/detail/metz-connect-usa-inc/PR20203VBDN/12342894) | PR20203VBDN | Board interface connector | 10 | **$10.10** | ❌ | ☐ | ☐ |
+| 6 | [10 µF Capacitor (Samsung Electro-Mechanics)](https://www.digikey.ca/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549) | CL21A106KAYNNNE | Power supply decoupling | 10 | **$1.22** | ❌ | ☐ | ☐ |
+| 7 | Female Pin Headers (Various) | — | Locally sourced interface connectors | 30 | **$10.47** | ❌ | ☐ | ☐ |
+
+**Subtotal:** **$70.56 CAD**
+
+---
+
+
 
 # 🔌 Gradient Filter Circuit
 
@@ -452,15 +475,17 @@ The following tools, equipment, and consumables are required for the manual sold
 | FHDO-GPA Active Components and Accessories | $633.56 |
 | FHDO-GPA Passive Components and Printed Circuit Board | $243.02 |
 | Cables and Connectors | $176.85 |
+| Red Pitaya to FHDO-GPA Adapter Board | $70.56 |
 | Gradient Filter Circuit | $106.51 |
 | Switching DC Power Supply for GPA | $623.09 |
 | Gradient Coils and Mechanical Components | $27.33 |
 | Phantoms Required for MRI Image Generation | $4.29 |
-| **Subtotal – Components Required for MRI Image Generation** | **$1,814.65** |
+| **Subtotal – Components Required for MRI Image Generation** | **$1,885.21** |
 | Gradient Power Amplifier Testing Equipment | $935.64 |
 | Soldering Equipment Required for FHDO-GPA Self-Assembly | $297.46 |
 | **Subtotal – Testing and Soldering Equipment** | **$1,233.10** |
-| **Grand Total Estimate – Additional Cost for MRI Image Generation** | **$3,047.75** |
+| **Grand Total Estimate – Additional Cost for MRI Image Generation** | **$3,118.31** |
+
 > **Note:** The estimated costs are based on the listed component prices, material consumption, testing equipment, and soldering tools. Actual costs may vary depending on supplier availability, geographical location, shipping charges, and applicable taxes. The overall procurement cost may be reduced if the required testing and soldering equipment is already available at the assembly site. Supplier links, component specifications, and compatibility should be verified before ordering.
 
 ---
@@ -488,8 +513,8 @@ The following table summarizes the estimated total cost of building and operatin
 | Gradient System and Image Generation Components | $1,814.65 |
 | Gradient Power Amplifier Testing Equipment | $935.64 |
 | Soldering Equipment Required for FHDO-GPA Self-Assembly | $297.46 |
-| **Subtotal – Additional Cost for MRI Image Generation** | **$3,047.75** |
-| **Grand Total Estimate – Complete ERNIE Toolkit** | **$15,870.33** |
+| **Subtotal – Additional Cost for MRI Image Generation** | **$3,118.31** |
+| **Grand Total Estimate – Complete ERNIE Toolkit** | **$15,940.89** |
 ---
 
 ## Estimated Scanner Cost, Excluding Laboratory Equipment and Tools
@@ -504,8 +529,8 @@ The following table includes only the magnet, field mapping robot, RF system, gr
 | Field Mapping Robot | $2,543.30 |
 | Electronics Required for Signal Generation | $3,904.04 |
 | Other Important Electronics | $100.00 |
-| Gradient System and Image Generation Components | $1,814.65 |
-| **Grand Total Estimate – Scanner, Robot, and Electronics** | **$9,099.93** |
+| Gradient System and Image Generation Components | $1,885.21 |
+| **Grand Total Estimate – Scanner, Robot, and Electronics** | **$9,170.49** |
 
 ---
 
@@ -513,12 +538,13 @@ The following table includes only the magnet, field mapping robot, RF system, gr
 
 | Configuration | Total Cost (CAD) |
 |---------------|-----------------:|
-| Complete ERNIE Toolkit, Including Laboratory Equipment and Tools | **$15,870.33**  |
-| ERNIE Scanner, Robot, and Electronics, Excluding Laboratory Equipment and Tools | **$9,099.93** |
-| **Potential Cost Savings** | **$6,486.95 (41.62%)** |
+| Complete ERNIE Toolkit, Including Laboratory Equipment and Tools | **$15,940.89** |
+| ERNIE Scanner, Robot, and Electronics, Excluding Laboratory Equipment and Tools | **$9,170.49** |
+| **Potential Cost Savings** | **$6,770.40 (42.47%)** |
 
-> **Note:** These costs are estimates based on the components, materials, electronics, tools, and equipment listed in the Bill of Materials (BOM). Actual costs may vary depending on supplier availability, geographical location, shipping charges, applicable taxes, and access to existing laboratory infrastructure. Institutions with existing laboratory equipment and tools may reproduce the ERNIE scanner at a substantially lower cost.
+> **Note:** These costs are estimates based on the components, materials, electronics, tools, and equipment listed in the Bill of Materials (BOM). Actual costs may vary depending on supplier availability, geographical location, shipping charges, applicable taxes, and access to existing laboratory infrastructure.
 
 ---
+
 
 
