@@ -22,13 +22,12 @@ This document provides a comprehensive Bill of Materials (BOM) covering the comp
 # 🧳 Carrying Case
 
 | No. | Part | Part Number | Notes | Qty. | Total Cost (CAD) | 3D Printed | On-site for Assembly |
-|:---:|-------|-------------|-------|:---:|:----------------:|:----------:|:-------------------:|
-| 1 | | Case (Used to carry tools and parts to the assembly site) | [Travel Suitcase (Amazon)](https://www.amazon.ca/Atlantic-Acclaim-Hardside-Spinner-20-Inch/dp/B09LZNQLB9) or [NANUK 935 Waterproof Hard Case with Wheels](https://www.amazon.ca/Nanuk-Waterproof-Hard-Wheels-Empty/dp/B00BP8UL9Q)  | | AL21769009 | 1 | **$90.55** | ❌ | ☐ |
+|:---:|------|-------------|-------|:---:|:----------------:|:----------:|:-------------------:|
+| 1 | [NANUK 935 Waterproof Hard Camera Case with Wheels (Amazon)](https://www.amazon.ca/NANUK-Cubed-Camera-Lenses-Carry/dp/B00BP8UNFS?th=1) | B00BP8UNFS | Protective carrying case for transporting ERNIE scanner components, tools, and accessories to the assembly site | 1 | **$374.00** | ❌ | ☐ |
 
-**Subtotal:** **$90.55**
+**Subtotal:** **$374.00 CAD**
 
 ---
-
 # 🧲 Magnet
 
 | No. | Part | Part Number | Notes | Qty. | Total Cost (CAD) | 3D Printed | Added to Assembly | Disassembled |
@@ -200,7 +199,7 @@ An example of a successfully acquired MR signal using the ERNIE scanner is shown
 | 8 | [Vector Network Analyzer (VNA) - Siglent SVA1015X](https://siglentna.com/product/sva1015x/)| 1 | **$1,944.00** | ☐ | ☐ |
 | 9 | [Cutter (DEWALT Impact Shears Attachment - DWASHRIR)](https://www.amazon.ca/DEWALT-DWASHRIR-Impact-Shears-Attachment/dp/B01BSAWORC) | 1 | **$70.00** | ☐ | ☐ |
 
-**Subtotal:** **$2,045.08**
+**Subtotal:** **$3,989.08**
 
 ---
 
@@ -224,14 +223,24 @@ An example of a successfully acquired MR signal using the ERNIE scanner is shown
 
 ---
 
-# 💰 Estimated Total Cost
+# # 💰 Estimated Total Cost for MR Signal Acquisition
 
-| Description | Cost |
-|------------|------:|
-| **Grand Total Estimate** | **$10,516.12** |
-
-
+| Description | Total Cost (CAD) |
+|-------------|-----------------:|
+| Carrying Case | $374.00 |
+| Magnet | $737.94 |
+| Spare Magnets | $58.70 |
+| Tools Required for Magnet Assembly | $157.03 |
+| Robot Assembly | $2,543.30 |
+| Tools Required for Robot Assembly | $69.01 |
+| Magnet Disassembly | $20.53 |
+| Electronics Required for Signal Generation | $3,904.04 |
+| Required Laboratory Equipment | $3,989.08 |
+| Other Important Laboratory Equipment | $868.95 |
+| Other Important Electronics | $100.00 |
+| **Subtotal – MR Signal Acquisition** | **$12,822.58** |
 ---
+
 
 # 🖼️ Gradient System and Electronics Required for Image Generation
 
@@ -456,5 +465,60 @@ The following tools, equipment, and consumables are required for the manual sold
 
 ---
 
+# 💰 Overall Estimated Cost of the ERNIE Educational Low-Field MRI Toolkit
+
+The following table summarizes the estimated total cost of building and operating the ERNIE educational low-field MRI toolkit, including the magnet, field mapping robot, RF system, gradient system, associated electronics, laboratory equipment, and tools required for assembly, testing, MR signal acquisition, and MRI image generation.
+
+## Complete Toolkit Cost, Including Laboratory Equipment and Tools
+
+| Description | Total Cost (CAD) |
+|-------------|-----------------:|
+| Carrying Case | $374 |
+| Magnet | $737.94 |
+| Spare Magnets | $58.70 |
+| Tools Required for Magnet Assembly | $157.03 |
+| Robot Assembly | $2,543.30 |
+| Tools Required for Robot Assembly | $69.01 |
+| Magnet Disassembly | $20.53 |
+| Electronics Required for Signal Generation | $3,904.04 |
+| Required Laboratory Equipment | $3,989.08 |
+| Other Important Laboratory Equipment | $868.95 |
+| Other Important Electronics | $100.00 |
+| **Subtotal – MR Signal Acquisition** | **$12,822.58** |
+| Gradient System and Image Generation Components | $1,814.65 |
+| Gradient Power Amplifier Testing Equipment | $935.64 |
+| Soldering Equipment Required for FHDO-GPA Self-Assembly | $297.46 |
+| **Subtotal – Additional Cost for MRI Image Generation** | **$3,047.75** |
+| **Grand Total Estimate – Complete ERNIE Toolkit** | **$15,870.33** |
+---
+
+## Estimated Scanner Cost, Excluding Laboratory Equipment and Tools
+
+For institutions and laboratories that already have access to the required laboratory equipment, assembly tools, soldering equipment, and testing instrumentation, the cost of building the ERNIE educational low-field MRI scanner can be substantially reduced.
+
+The following table includes only the magnet, field mapping robot, RF system, gradient system, imaging phantoms, and associated electronics required for MR signal acquisition and MRI image generation.
+
+| Description | Total Cost (CAD) |
+|-------------|-----------------:|
+| Magnet | $737.94 |
+| Field Mapping Robot | $2,543.30 |
+| Electronics Required for Signal Generation | $3,904.04 |
+| Other Important Electronics | $100.00 |
+| Gradient System and Image Generation Components | $1,814.65 |
+| **Grand Total Estimate – Scanner, Robot, and Electronics** | **$9,099.93** |
+
+---
+
+## Summary of Estimated Costs
+
+| Configuration | Total Cost (CAD) |
+|---------------|-----------------:|
+| Complete ERNIE Toolkit, Including Laboratory Equipment and Tools | **$15,870.33**  |
+| ERNIE Scanner, Robot, and Electronics, Excluding Laboratory Equipment and Tools | **$9,099.93** |
+| **Potential Cost Savings** | **$6,486.95 (41.62%)** |
+
+> **Note:** These costs are estimates based on the components, materials, electronics, tools, and equipment listed in the Bill of Materials (BOM). Actual costs may vary depending on supplier availability, geographical location, shipping charges, applicable taxes, and access to existing laboratory infrastructure. Institutions with existing laboratory equipment and tools may reproduce the ERNIE scanner at a substantially lower cost.
+
+---
 
 
