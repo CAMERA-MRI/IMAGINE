@@ -341,8 +341,8 @@ The gradient filter circuit is used to reduce unwanted high-frequency interferen
 | 1 | [Filter Inductor (CODACA CPER3231-101MC)](https://www.digikey.ca/en/products/detail/codaca/CPER3231-101MC/16516449) | 4044-CPER3231-101MC-ND | Inductor for gradient filter circuit | 3 | **$70.15** | ❌ | ☐ | ☐ |
 | 2 | [Filter Capacitor (Murata GCJ55DR7LV474KW01K)](https://www.digikey.ca/en/products/detail/murata-electronics/GCJ55DR7LV474KW01K/16821311) | 490-GCJ55DR7LV474KW01KTR-ND | Capacitor for gradient filter circuit | 6 | **$11.38** | ❌ | ☐ | ☐ |
 | 3 | [Filter Breadboard (Amazon)](https://www.amazon.ca/LampVPath-Prototype-Breadboard-Universal-Printed/dp/B07Y3NYX9C) | FILTER BOARD | Prototype PCB for gradient filter assembly | 2 | **$9.00** | ❌ | ☐ | ☐ |
-
-**Subtotal:** **$90.53 CAD**
+| 4 | [Epoxy Glue (LePage Speed Set Instant Mix, 14 mL)](https://www.homedepot.ca/product/lepage-lepage-speed-set-instant-mix-epoxy-14-ml/1000479016) | 1028091 | For attaching the copper shielding to the gradient filter casing and its cover | 1 | **$15.98** | ❌ | ☐ | ☐ |
+**Subtotal:** **$106.51 CAD**
 
 > **Note:** Confirm the required quantities of inductors, capacitors, and filter boards for all three gradient channels before purchasing.
 
@@ -443,16 +443,15 @@ The following tools, equipment, and consumables are required for the manual sold
 | FHDO-GPA Active Components and Accessories | $633.56 |
 | FHDO-GPA Passive Components and Printed Circuit Board | $243.02 |
 | Cables and Connectors | $176.85 |
-| Gradient Filter Circuit | $90.53 |
+| Gradient Filter Circuit | $106.51 |
 | Switching DC Power Supply for GPA | $623.09 |
 | Gradient Coils and Mechanical Components | $27.33 |
 | Phantoms Required for MRI Image Generation | $4.29 |
-| **Subtotal – Components Required for MRI Image Generation** | **$1,798.67** |
+| **Subtotal – Components Required for MRI Image Generation** | **$1,814.65** |
 | Gradient Power Amplifier Testing Equipment | $935.64 |
 | Soldering Equipment Required for FHDO-GPA Self-Assembly | $297.46 |
 | **Subtotal – Testing and Soldering Equipment** | **$1,233.10** |
-| **Grand Total Estimate – Additional Cost for MRI Image Generation** | **$3,031.77** |
-
+| **Grand Total Estimate – Additional Cost for MRI Image Generation** | **$3,047.75** |
 > **Note:** The estimated costs are based on the listed component prices, material consumption, testing equipment, and soldering tools. Actual costs may vary depending on supplier availability, geographical location, shipping charges, and applicable taxes. The overall procurement cost may be reduced if the required testing and soldering equipment is already available at the assembly site. Supplier links, component specifications, and compatibility should be verified before ordering.
 
 ---
