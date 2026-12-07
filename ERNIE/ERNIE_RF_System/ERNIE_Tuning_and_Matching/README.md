@@ -1,4 +1,3 @@
-
 # ERNIE RF System: Tuning and Matching Circuit
 
 ## Overview
@@ -28,7 +27,6 @@ The components, tools, and equipment required for fabrication, assembly, and tes
 | Inner Diameter | 40 mm |
 | Outer Diameter | 44 mm |
 | Copper Wire Gauge | 18 AWG |
-| Coil Inductance | Approximately 13.76 µH |
 | Coil Former Material | PLA |
 | Target Input Impedance | 50 Ω |
 | RF Coil Function | Transmission and Reception |
@@ -49,7 +47,7 @@ The components, tools, and equipment required for fabrication, assembly, and tes
 ### Phase 2: Tuning and Matching Circuit Assembly
 
 1. Prepare the fixed and variable capacitors required for the tuning and matching circuit.
-2. Select suitable capacitor values based on the measured RF coil inductance and the Larmor frequency of 2.143 MHz.
+2. Select suitable capacitor values based on the measured RF coil inductance and the Larmor frequency.
 3. Assemble the capacitors according to the tuning and matching circuit schematic.
 4. Use high-Q capacitors with suitable RF voltage and current ratings to minimize RF losses.
 5. Keep the electrical connections as short as possible to minimize parasitic inductance and capacitance.
@@ -63,8 +61,8 @@ The tuning and matching circuit is housed inside a [Bud Industries CU-234 Alumin
 
 2. Mark the positions of the two SMA connectors:
 
-   - **Coil-side SMA connector:** Connects the tuning and matching circuit to the RF coil.
-   - **T/R switch-side SMA connector:** Connects the tuning and matching circuit to the Coil port of the passive T/R switch.
+   - **RF Coil-side SMA connector:** Connects the tuning and matching circuit to the RF coil.
+   - **T/R Switch-side SMA connector:** Connects the tuning and matching circuit to the Coil port of the passive T/R switch.
 
 3. Carefully drill the required holes in the aluminum enclosure using an appropriate drill bit, following the same procedure used for the LNA enclosure.
 
@@ -74,7 +72,7 @@ The tuning and matching circuit is housed inside a [Bud Industries CU-234 Alumin
 
 6. Install the assembled tuning and matching circuit inside the aluminum enclosure.
 
-7. Connect the coil-side SMA connector and the T/R switch-side SMA connector to their corresponding terminals on the tuning and matching circuit.
+7. Connect the two SMA connectors to their corresponding terminals on the tuning and matching circuit.
 
 8. Ensure that the SMA connector grounds are in proper electrical contact with the aluminum enclosure.
 
@@ -88,19 +86,19 @@ The tuning and matching circuit is housed inside a [Bud Industries CU-234 Alumin
 
 13. Secure the enclosure cover to provide RF shielding and mechanical protection.
 
-> **Note:** The two SMA connectors support bidirectional RF signal transmission during excitation and reception. They are identified according to their connection to the RF coil and the passive T/R switch rather than as fixed input and output ports.
+> **Note:** Both SMA connectors support bidirectional RF signal transmission during excitation and reception.
 
 ---
 
 ## Estimation of the Tuning Capacitance
 
-The initial tuning capacitance can be estimated using the LC resonance equation:
+The initial equivalent resonating capacitance can be estimated using the LC resonance equation:
 
 $$
 f_0 = \frac{1}{2\pi\sqrt{LC}}
 $$
 
-Rearranging the equation:
+Rearranging the equation to calculate the capacitance:
 
 $$
 C = \frac{1}{4\pi^2 f_0^2 L}
@@ -108,13 +106,11 @@ $$
 
 Where:
 
-- $f_0$ = Larmor frequency (2.143 MHz)
-- $L$ = RF coil inductance (approximately 13.76 µH)
-- $C$ = Equivalent resonating capacitance
+- $f_0$ is the resonant frequency in Hz.
+- $L$ is the measured RF coil inductance in H.
+- $C$ is the equivalent resonating capacitance in F.
 
-For the ERNIE RF coil, the estimated equivalent resonating capacitance is approximately **401 pF**.
-
-> **Note:** This calculated capacitance provides an initial reference for the tuning circuit. The actual tuning and matching capacitor values should be determined experimentally, taking into account the circuit topology, parasitic capacitance, RF shielding, gradient coils, and sample loading conditions.
+> **Note:** The actual tuning and matching capacitor values should be determined experimentally, taking into account the circuit topology, parasitic capacitance, RF shielding, gradient coils, and sample loading conditions.
 
 ---
 
@@ -164,7 +160,7 @@ For the ERNIE RF coil, the estimated equivalent resonating capacitance is approx
 
 ### Phase 6: Quality Factor (Q) Measurement
 
-The quality factor (Q) provides information about the resonant characteristics and losses of the RF coil.
+The quality factor (Q) provides information about the resonant characteristics, bandwidth, and losses of the RF coil.
 
 The quality factor can be calculated using:
 
@@ -172,10 +168,26 @@ $$
 Q = \frac{f_0}{\Delta f}
 $$
 
+The resonance bandwidth is given by:
+
+$$
+\Delta f = f_2 - f_1
+$$
+
+Therefore:
+
+$$
+Q = \frac{f_0}{f_2-f_1}
+$$
+
 Where:
 
 - $f_0$ is the resonant frequency.
-- $\Delta f$ is the half-power (-3 dB) resonance bandwidth, determined using an appropriate measurement configuration.
+- $\Delta f$ is the half-power resonance bandwidth.
+- $f_1$ is the lower half-power frequency.
+- $f_2$ is the upper half-power frequency.
+
+The half-power frequencies should be determined using an appropriate resonance measurement configuration, rather than directly applying a -3 dB threshold to the S11 reflection dip.
 
 1. Measure the unloaded quality factor without the imaging phantom.
 2. Measure the loaded quality factor with the imaging phantom inside the RF coil.
@@ -185,14 +197,14 @@ Where:
 
 ## Recording Experimental Results
 
-The following table can be used to document the performance of the ERNIE RF coil and tuning and matching circuit.
+The following table can be used to document the measured performance of the ERNIE RF coil and tuning and matching circuit.
 
 | Parameter | Target / Reference Value | Measured Value |
 |-----------|--------------------------|----------------|
 | Larmor Frequency | 2.143 MHz | — |
 | RF Coil Resonance Frequency | 2.143 MHz | — |
-| RF Coil Inductance | Approximately 13.76 µH | — |
-| Estimated Equivalent Resonating Capacitance | Approximately 401 pF | — |
+| RF Coil Inductance | Experimentally determined | — |
+| Equivalent Resonating Capacitance | Calculated | — |
 | Input Impedance | 50 Ω | — |
 | S11 Reflection Coefficient | Below -20 dB | — |
 | Preferred S11 | -30 dB or lower | — |
@@ -210,8 +222,8 @@ The following table can be used to document the performance of the ERNIE RF coil
 Following successful tuning and impedance matching, integrate the RF coil and the shielded tuning and matching circuit with the remaining components of the ERNIE RF system.
 
 1. Disconnect the VNA from the tuning and matching circuit.
-2. Connect the **RF Coil SMA port** of the tuning and matching enclosure to the RF coil using a suitable 50 Ω coaxial cable.
-3. Connect the **T/R Switch SMA port** of the tuning and matching enclosure to the Coil port of the passive T/R switch.
+2. Connect the **RF Coil SMA port** of the tuning and matching enclosure to the RF coil using a suitable shielded coaxial cable.
+3. Connect the **T/R Switch SMA port** of the tuning and matching enclosure to the Coil port of the passive T/R switch using a suitable 50 Ω coaxial cable.
 4. Verify all SMA connections and ensure proper grounding of the aluminum enclosure.
 
 ### RF Transmit Chain
@@ -222,7 +234,7 @@ Following successful tuning and impedance matching, integrate the RF coil and th
 
 **RF Coil → Tuning and Matching Circuit → Passive T/R Switch → Low-Noise Amplifier → Red Pitaya Receiver**
 
-After integration:
+### MR Signal Acquisition
 
 1. Verify all RF connections and grounding.
 2. Confirm sufficient transmit-to-receive isolation to protect the low-noise amplifier.
@@ -240,7 +252,7 @@ After integration:
 - Verify the scanner's actual Larmor frequency before performing RF coil tuning and matching.
 - Retune and rematch the RF coil whenever significant changes are made to the RF coil geometry, RF shielding, gradient system, or sample loading.
 - Ensure proper electrical continuity between the aluminum enclosure and the SMA connector grounds.
-- Use short, shielded 50 Ω coaxial cables to connect the RF coil, tuning and matching circuit, and passive T/R switch.
+- Use short, shielded coaxial cables to connect the RF coil, tuning and matching circuit, and passive T/R switch.
 - Ensure that the tuning and matching capacitors are rated for the expected RF transmit voltage and current.
 - Minimize the length of electrical connections to reduce parasitic effects.
 - Verify the tuning and matching performance after installing the aluminum enclosure cover.
