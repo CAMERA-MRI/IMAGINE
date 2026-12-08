@@ -298,7 +298,7 @@ All costs listed in the following sections are in Canadian dollars (CAD).
 | 5 | [50 kΩ Resistor](https://www.digikey.ca/en/products/detail/vishay-dale-thin-film/PLTT0805Z5002QGT5/2552100) | PLTT50.0KACT-ND | R36, R39 | 2 | **$15.72** | ❌ | ☐ | ☐ |
 | 6 | [0.22 µF Capacitor](https://www.digikey.ca/en/products/detail/kemet/C0805C224K5RACTU/754753) | 399-C0805C224K5RACTUTR-ND | C10 | 2 | **$0.56** | ❌ | ☐ | ☐ |
 | 7 | [22 µF Capacitor](https://www.digikey.ca/en/products/detail/holy-stone-enterprise-co-ltd/C0805B226M025T/16895038) | 4587-C0805B226M025TTR-ND | C18 | 2 | **$1.04** | ❌ | ☐ | ☐ |
-| 8 | [0.1 µF Capacitor](https://www.digikey.ca/en/products/detail/kemet/C0805C104K3RACTU/411167) | 399-C0805C104K3RACTUTR-ND | C42, C52, C72, C92; additional references to verify: C19, C31, C28, C32, C24 | 10 | **$1.50** | ❌ | ☐ | ☐ |
+| 8 | [0.1 µF Capacitor](https://www.digikey.ca/en/products/detail/kemet/C0805C104K3RACTU/411167) | 399-C0805C104K3RACTUTR-ND | C42, C52, C72, C92, C19, C31, C28, C32, C24 | 10 | **$1.50** | ❌ | ☐ | ☐ |
 | 9 | [100 µF Polarized Capacitor](https://www.digikey.ca/en/products/detail/nichicon/UCD1V101MCL6GS/2549719) | 153CLV-1010 (493-6420-1-ND) | C5, C6, C7 | 3 | **$1.95** | ❌ | ☐ | ☐ |
 | 10 | [MA03-1 Pin Header](https://www.digikey.ca/en/products/detail/adam-tech/PH2-08-UA/9830443) | 2057-PH2-08-UA-ND | SV2 | 1 | **$0.13** | ❌ | ☐ | ☐ |
 | 11 | [MA04-2 Pin Header](https://www.digikey.ca/en/products/detail/adam-tech/PH2-08-UA/9830443) | 2057-PH2-08-UA-ND | SV1, SV3, SV4 | 3 | **$0.39** | ❌ | ☐ | ☐ |
