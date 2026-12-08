@@ -84,5 +84,4 @@ The repository provides open-source hardware designs, software resources, fabric
   <i>Figure: CAMERA–IMAGINE–ERNIE project structure and organization of hardware, software, and educational resources.</i>
 </p>
 
----<img width="2172" height="724" alt="CAMERA–IMAGINE–ERNIE Project Structure" src="https://github.com/user-attachments/assets/7a770734-a9e2-4242-a3a6-86ee3fbc42a0" />
 
