@@ -510,7 +510,7 @@ The following table summarizes the estimated total cost of building and operatin
 | Other Important Laboratory Equipment | $868.95 |
 | Other Important Electronics | $100.00 |
 | **Subtotal – MR Signal Acquisition** | **$12,822.58** |
-| Gradient System and Image Generation Components | $1,814.65 |
+| Gradient System and Image Generation Components | $1,885.21 |
 | Gradient Power Amplifier Testing Equipment | $935.64 |
 | Soldering Equipment Required for FHDO-GPA Self-Assembly | $297.46 |
 | **Subtotal – Additional Cost for MRI Image Generation** | **$3,118.31** |
