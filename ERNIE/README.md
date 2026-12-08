@@ -67,3 +67,22 @@ This toolkit was used to train participants at the ESMRMB 2025 Conference, The M
 
    </p>
 </p>
+
+---
+
+### 📂 ERNIE Project Structure and Documentation
+
+The following flowchart provides an overview of the CAMERA–IMAGINE–ERNIE GitHub repository structure. It illustrates the organization of the ERNIE toolkit, including the complete Bill of Materials (BOM), magnet, field mapping robot, gradient system, console, RF system, imaging phantoms, and training resources.
+
+The repository provides open-source hardware designs, software resources, fabrication and assembly instructions, testing procedures, and educational materials to support the reproducibility of the ERNIE low-field MRI scanner.
+
+<p align="center">
+  <img width="100%" alt="CAMERA–IMAGINE–ERNIE Project Structure" src="https://github.com/user-attachments/assets/7a770734-a9e2-4242-a3a6-86ee3fbc42a0" />
+</p>
+
+<p align="center">
+  <i>Figure: CAMERA–IMAGINE–ERNIE project structure and organization of hardware, software, and educational resources.</i>
+</p>
+
+---<img width="2172" height="724" alt="CAMERA–IMAGINE–ERNIE Project Structure" src="https://github.com/user-attachments/assets/7a770734-a9e2-4242-a3a6-86ee3fbc42a0" />
+
