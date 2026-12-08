@@ -33,15 +33,15 @@ This document provides a comprehensive Bill of Materials (BOM) covering the comp
 | No. | Part | Part Number | Notes | Qty. | Total Cost (CAD) | 3D Printed | Added to Assembly | Disassembled |
 |:---:|-------|-------------|-------|:---:|:----------------:|:----------:|:----------------:|:------------:|
 | 1 | [Ring 42](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/ERNIE_Magnet/Scanner%20parts%20for%203D%20printing/ERNIE%201%262%20rings%20and%20lids%20(.stl)/Ring%2042%20(105mm_length%20).stl) | — | Approximately **134 g PLA** per ring | 2 | — | ✅ | ☐ | ☐ |
-| 2 | [Ring 251](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/Build%20your%20own%20Design/Magnet/Scanner%20parts%20for%203D%20printing/ERNIE%201%262%20rings%20and%20lids%20(.stl)/Ring%20251.stl) | — | Approximately **134 g PLA** per ring | 2 | — | ✅ | ☐ | ☐ |
-| 3 | [Ring 288](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/Build%20your%20own%20Design/Magnet/Scanner%20parts%20for%203D%20printing/ERNIE%201%262%20rings%20and%20lids%20(.stl)/Ring%20288.stl) | — | Approximately **134 g PLA** per ring | 2 | — | ✅ | ☐ | ☐ |
+| 2 | [Ring 251](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/ERNIE_Magnet/Scanner%20parts%20for%203D%20printing/ERNIE%201%262%20rings%20and%20lids%20(.stl)/Ring%20251.stl) | — | Approximately **134 g PLA** per ring | 2 | — | ✅ | ☐ | ☐ |
+| 3 | [Ring 288](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/ERNIE_Magnet/Scanner%20parts%20for%203D%20printing/ERNIE%201%262%20rings%20and%20lids%20(.stl)/Ring%20288.stl) | — | Approximately **134 g PLA** per ring | 2 | — | ✅ | ☐ | ☐ |
 | 4 | [Ring 321](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/Build%20your%20own%20Design/Magnet/Scanner%20parts%20for%203D%20printing/ERNIE%201%262%20rings%20and%20lids%20(.stl)/Ring%20321%20(105mm_length).stl) | — | Approximately **134 g PLA** per ring | 1 | — | ✅ | ☐ | ☐ |
-| 5 | [Lid for Ring 42](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/Build%20your%20own%20Design/Magnet/Scanner%20parts%20for%203D%20printing/ERNIE%201%262%20rings%20and%20lids%20(.stl)/Lid_For_Ring_42.stl)| — | Approximately **45 g PLA** each | 2 | — | ✅ | ☐ | ☐ |
-| 6 | [Lid for Ring 251](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/Build%20your%20own%20Design/Magnet/Scanner%20parts%20for%203D%20printing/ERNIE%201%262%20rings%20and%20lids%20(.stl)/Lid_For_Rings%20288%20and%20251.stl) | — | Approximately **45 g PLA** each | 2 | — | ✅ | ☐ | ☐ |
-| 7 | [Lid for Ring 288](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/Build%20your%20own%20Design/Magnet/Scanner%20parts%20for%203D%20printing/ERNIE%201%262%20rings%20and%20lids%20(.stl)/Lid_For_Rings%20288%20and%20251.stl) | — | Approximately **45 g PLA** each | 2 | — | ✅ | ☐ | ☐ |
-| 8 | [Lid for Ring 321](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/Build%20your%20own%20Design/Magnet/Scanner%20parts%20for%203D%20printing/ERNIE%201%262%20rings%20and%20lids%20(.stl)/Ring%20321%20(105mm_length).stl) | — | Approximately **45 g PLA** | 1 | — | ✅ | ☐ | ☐ |
+| 5 | [Lid for Ring 42](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/ERNIE_Magnet/Scanner%20parts%20for%203D%20printing/ERNIE%201%262%20rings%20and%20lids%20(.stl)/Lid_For_Ring_42.stl)| — | Approximately **45 g PLA** each | 2 | — | ✅ | ☐ | ☐ |
+| 6 | [Lid for Ring 251](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/ERNIE_Magnet/Scanner%20parts%20for%203D%20printing/ERNIE%201%262%20rings%20and%20lids%20(.stl)/Lid_For_Rings%20288%20and%20251.stl) | — | Approximately **45 g PLA** each | 2 | — | ✅ | ☐ | ☐ |
+| 7 | [Lid for Ring 288](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/ERNIE_Magnet/Scanner%20parts%20for%203D%20printing/ERNIE%201%262%20rings%20and%20lids%20(.stl)/Lid_For_Rings%20288%20and%20251.stl) | — | Approximately **45 g PLA** each | 2 | — | ✅ | ☐ | ☐ |
+| 8 | [Lid for Ring 321](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/ERNIE_Magnet/Scanner%20parts%20for%203D%20printing/ERNIE%201%262%20rings%20and%20lids%20(.stl)/Lid_For_Ring_321.stl) | — | Approximately **45 g PLA** | 1 | — | ✅ | ☐ | ☐ |
 | 9 | [180 mm Brass Rods (McMaster-Carr)](https://www.mcmaster.com/catalog/131/3633/90162A050) | 90162A050 | Purchase two 1 m rods, and cut each 1m rod into 5 **180 mm** rods. | 8 | **$39.54** | ❌ | ☐ | ☐ |
-| 10 | [Ring Spacers](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/Build%20your%20own%20Design/Magnet/Scanner%20parts%20for%203D%20printing/ERNIE%201%262%20rings%20and%20lids%20(.stl)/Ring_spacers.stl) | — | Approximately **100 g PLA** required for 80 spacers | 48 | — | ✅ | ☐ | ☐ |
+| 10 | [Ring Spacers](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/ERNIE_Magnet/Scanner%20parts%20for%203D%20printing/ERNIE%201%262%20rings%20and%20lids%20(.stl)/Ring_spacers.stl) | — | Approximately **100 g PLA** required for 80 spacers | 48 | — | ✅ | ☐ | ☐ |
 | 11 | [M4 Brass Nuts (Amazon)](https://www.amazon.ca/100pcs-Solid-Brass-Copper-Screw/dp/B0CQGYC7JZ) | B0CQGYC7JZ | Pack of 50 | 8 | **$11.33** | ❌ | ☐ | ☐ |
 | 12 | [M3 Brass Screws (Amazon)](https://www.amazon.ca/dp/B0CT3W8148) | a23122400ux0074 | Brass screws are preferred (60/pack) | 54 | **$13.99** | ❌ | ☐ | ☐ |
 | 13 | [Dome-shaped Nuts (M4, McMaster-Carr)](https://www.mcmaster.com/products/dome-nuts/thread-size~m4/) | 90527A505 | Pack of 100 | 8 | **$22.96** | ❌ | ☐ | ☐ |
@@ -89,8 +89,8 @@ This document provides a comprehensive Bill of Materials (BOM) covering the comp
 | 2 | M4 & M3 Screws | — | 8 | Included with the rails | — | ❌ | ☐ | ☐ |
 | 3 | [Arduino Uno R4 Minima](https://thepihut.com/products/arduino-uno-r4-minima) | ABX00080 | 1 | Arduino Uno development board | **$33.50** | ❌ | ☐ | ☐ |
 | 4 | [Motor Drivers](https://www.aliexpress.com/item/1005005967708477.html) | — | 3 | Stepper motor drivers | **$34.62** | ❌ | ☐ | ☐ |
-| 5 | [Motor Driver + Arduino Casing](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/Build%20your%20own%20Design/Magnet/Scanner%20parts%20for%203D%20printing/Motor%20Driver%20Casing.stl) | — | 1 | PLA printed | — | ✅ | ☐ | ☐ |
-| 6 | [Scanner Base for Field Mapping](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/Build%20your%20own%20Design/Magnet/Scanner%20parts%20for%203D%20printing/Scanner%20Base%20for%20field%20mapping.stl) | — | 4 | PLA printed | — | ✅ | ☐ | ☐ |
+| 5 | [Motor Driver + Arduino Casing](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/ERNIE_Magnet/Scanner%20parts%20for%203D%20printing/Motor%20Driver%20Casing.stl) | — | 1 | PLA printed | — | ✅ | ☐ | ☐ |
+| 6 | [Scanner Base for Field Mapping](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/ERNIE_Magnet/Scanner%20parts%20for%203D%20printing/Scanner%20Base%20for%20field%20mapping.stl) | — | 4 | PLA printed | — | ✅ | ☐ | ☐ |
 | 7 | [Connecting Wires](https://www.amazon.ca/TUOFENG-Hookup-Wires-6-Different-Colored/dp/B0CM2Y7V1Z) | 22 AWG | 25 | Cut to required lengths | **$23.99** | ❌ | ☐ | ☐ |
 | 8 |[DC Power Supply](https://www.amazon.ca/dp/B0B9XGQQSR)| CA-24V-3A-72W | 1 | 24 V, 3 A | **$22.99** | ❌ | ☐ | ☐ |
 | 9 | [Laptop](https://www.amazon.ca/dp/B0GMV73BNZ) | HP 15 | 1 | Install Ubuntu to run MaRGE | **$689.99** | ❌ | ☐ | ☐ |
@@ -124,8 +124,8 @@ This document provides a comprehensive Bill of Materials (BOM) covering the comp
 | No. | Part | Part Number | Qty. | Notes | Total Cost (CAD) | Available | On-site for Assembly |
 |:---:|------|-------------|:---:|-------|:----------------:|:---------:|:-------------------:|
 | 1 | [Magnet Ouster (Wooden Chopsticks)](https://www.amazon.ca/Heiwa-Wooden-Chospticks-Pairs-Pack/dp/B07B6LP24M) | 871392000899 | 1 | Sharpen to push magnets out of the rings safely | **$11.54** | ☐ | ☐ |
-| 2 |[3D Printed Disassembly Tray)](https://github.com/CAMERAMRI/IMAGINE/blob/main/ERNIE/Build%20your%20own%20Design/Magnet/Scanner%20disassembly/Disassembly%20Tray.stl) | — | 1 | PLA printed | — | ✅ | ☐ |
-| 3 | [3D Printed Disassembly Tray Cover)](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/Build%20your%20own%20Design/Magnet/Scanner%20disassembly/Disassembly%20Tray_Cover.stl)  | — | 1 | 3D printed | — | ✅ | ☐ |
+| 2 |[3D Printed Disassembly Tray)](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/ERNIE_Magnet/Scanner%20disassembly/Disassembly%20Tray.stl) | — | 1 | PLA printed | — | ✅ | ☐ |
+| 3 | [3D Printed Disassembly Tray Cover)](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/ERNIE_Magnet/Scanner%20disassembly/Disassembly%20Tray_Cover.stl)  | — | 1 | 3D printed | — | ✅ | ☐ |
 | 4 | [Cutter Knife](https://www.amazon.ca/TIFICAL-Retractable-Snap-Off-Wrapping-Cardboard/dp/B0D634MZ99) | 016392515244 | 1 | Used for sharpening the magnet ouster | **$8.99** | ☐ | ☐ |
 | 5 | [M3 Brass Heat-set Inserts](https://www.amazon.ca/dp/B0DC43HJKN) | a24062300ux0395 | 9 | Same inserts used in the magnet rings | — | ☐ | ☐ |
 | 6 | [Non-magnetic Brass Screws](https://www.amazon.ca/dp/B0CT3W8148) | — | 9 | Same screws used for the magnet rings | — | ☐ | ☐ |
@@ -156,11 +156,11 @@ An example of a successfully acquired MR signal using the ERNIE scanner is shown
 | 4 | [RFPA Power Supply (SRA KD3005D)](https://www.digikey.ca/en/products/detail/sra-soldering-products/KD3005D/10709902) | 2260-KD3005D | 1 | 12 V, 300 mA | **$138.04** | ☐ | ☐ |
 | 5 | [LNA Power Supply (SRA KD3005D)](https://www.digikey.ca/en/products/detail/sra-soldering-products/KD3005D/10709902) | 2260-KD3005D | 1 | 12 V, 100 mA | **$138.04** | ☐ | ☐ |
 | 6 |[Passive TR Switch](https://gitlab.com/osii/rf-system/tr-switches/passive-tr-switch)| — | 1 | PCB fabricated following the OSI² TR switch design | **$100.00** | ☐ | ☐ |
-| 7 |[RF Coil](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/Build%20your%20own%20Design/Magnet/Scanner%20parts%20for%203D%20printing/RF_Coil.stl)| — | 1 | RF transmit/receive coil | — | ☐ | ☐ |
-| 8 | [RF Coil Base](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/Build%20your%20own%20Design/Magnet/Scanner%20parts%20for%203D%20printing/Ernie_RF%20Coil%20base.stl) | — | 1 | PLA printed | — | ☐ | ☐ |
+| 7 |[RF Coil_Former](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/ERNIE_Magnet/Scanner%20parts%20for%203D%20printing/RF_Coil.stl)| — | 1 | RF transmit/receive coil | — | ✅ | ☐ |
+| 8 | [RF Coil Base](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/ERNIE_Magnet/Scanner%20parts%20for%203D%20printing/Ernie_RF%20Coil%20base.stl) | — | 1 | PLA printed | — | ✅ | ☐ |
 | 9 | [Copper Enamelled Wire (Magnet Wire)](https://www.digikey.ca/en/products/detail/cnc-tech/610216/4924215) | — | 1 | For winding RF coils | **$211.28** | ☐ | ☐ |
 | 10 | [Variable Tuning & Matching Capacitor (Passive Plus PPZN30100)](https://www.digikey.ca/en/products/detail/passive-plus/PPZN30100/19235833) | PPZN30100 | 2 | Used together with fixed capacitors | **$156.94** | ☐ | ☐ |
-| 11 | [Phantom Holder](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/Build%20your%20own%20Design/Magnet/Scanner%20parts%20for%203D%20printing/Phantom_18AWG.3mf) | — | 1 | Fill cylindrical phantom holder with olive oil | — | ☐ | ☐ |
+| 11 | [Phantom Holder](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/ERNIE_Magnet/Scanner%20parts%20for%203D%20printing/Phantom_18AWG.3mf) | — | 1 | Fill cylindrical phantom holder with olive oil | — | ☐ | ☐ |
 | 12 | [Olive Oil (Mina Extra Virgin Olive Oil)](https://www.amazon.ca/Mina-Virgin-Extracted-Moroccan-Polyphenols/dp/B09JCMRY39) | — | 1 | Phantom filling | **$16.79** | ☐ | ☐ |
 | 13 | [SMA Cables (TE Connectivity Linx CSE-SGAM-305-SGAM)](https://www.digikey.ca/en/products/detail/te-connectivity-linx/CSE-SGAM-305-SGAM/14633985) | CSE-SGAM-305-SGAM | 12 | Purchase approximately 20 or more | **$146.76** | ☐ | ☐ |
 | 14 | [SMA Female–Female Adapter (GCT RFAD-SA3SA2-01-N-A)](https://www.digikey.ca/en/products/detail/gct/RFAD-SA3SA2-01-N-A/25819955)| RFAD-SA3SA2-01-N-A | 8 | SMA adapters | **$43.76** | ☐ | ☐ |
