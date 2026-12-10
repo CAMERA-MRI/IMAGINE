@@ -7,15 +7,15 @@ The <b>CAMERA-IMAGINE-MRI Education (ERNIE) toolkit</b> was designed to facilita
 
    1. A [30-minute lecture on OS-LF MR engineering concepts](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/Training%20sessions/Training%20material/Building%20your%20own%20Low%20field%20MRI_Dr%20Johnes_(%20MRI%20Uganda%20).mp4).
 
-2. An [animation](https://github.com/CAMERA-MRI/IMAGINE/tree/main/ERNIE/Build%20your%20own%20Design/Magnet/Instructions/Animation) providing a step-by-step guide for scanner assembly, including the [magnet assembly guide](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/Build%20your%20own%20Design/Magnet/Instructions/How%20to%20Assemble%20the%20Magnet.pdf), [robot assembly guide and field mapping (quality assurance)](https://github.com/SipanHovsep/Field_mapper_robot).
+2. An [animation](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/ERNIE_Magnet/Instructions/Animation/Assembly_Animation.mp4) providing a step-by-step guide for scanner assembly, including the [magnet assembly guide](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/ERNIE_Magnet/Instructions/How%20to%20assemble%20the%20magnet.pdf), [robot assembly guide and field mapping (quality assurance)](https://github.com/SipanHovsep/Field_mapper_robot).
 
-3. A [bill of materials](https://github.com/CAMERA-MRI/IMAGINE/tree/main/ERNIE/Build%20your%20own%20Design) and [3D printing instructions for the magnet](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/Build%20your%20own%20Design/Magnet/Instructions/ERNIE%203D%20printing%20instructions.pdf) and robotic field mapping parts.
+3. A [bill of materials](https://github.com/CAMERA-MRI/IMAGINE/tree/main/ERNIE/ERNIE_Complete_Bill%20of%20Materials%20(BOM)) and [3D printing instructions for the magnet](https://github.com/CAMERA-MRI/IMAGINE/blob/main/ERNIE/ERNIE_Magnet/Instructions/ERNIE%203D%20printing%20instructions.pdf) and robotic field mapping parts.
 
-4. [Tools for onsite assembly](https://github.com/CAMERA-MRI/IMAGINE/tree/main/ERNIE/Build%20your%20own%20Design).
+4. [Tools for onsite assembly](https://github.com/CAMERA-MRI/IMAGINE/tree/main/ERNIE/ERNIE_Complete_Bill%20of%20Materials%20(BOM)).
 
 5. Instructions and software to build the magnet and map its field homogeneity.
 
-6. The [magnet](https://github.com/CAMERA-MRI/IMAGINE/tree/main/ERNIE/Build%20your%20own%20Design/Magnet): a 7-ring, 80 mm (inner bore diameter) Halbach array producing ~50 mT, made from 98 neodymium (N48) magnets.
+6. The [magnet](https://github.com/CAMERA-MRI/IMAGINE/tree/main/ERNIE/ERNIE_Magnet): a 7-ring, 80 mm (inner bore diameter) Halbach array producing ~50 mT, made from 98 neodymium (N48) magnets.
 ### ERNIE Toolkit  🧲 for Onsite Assembly and Magnetic Field Mapping with Portable Storage System
       
 <p align="center">
