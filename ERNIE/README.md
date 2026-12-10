@@ -77,7 +77,7 @@ The following flowchart provides an overview of the CAMERA–IMAGINE–ERNIE Git
 The repository provides open-source hardware designs, software resources, fabrication and assembly instructions, testing procedures, and educational materials to support the reproducibility of the ERNIE low-field MRI scanner.
 
 <p align="center">
-  <img width="100%" alt="CAMERA–IMAGINE–ERNIE Project Structure" src="https://github.com/user-attachments/assets/7a770734-a9e2-4242-a3a6-86ee3fbc42a0" />
+  <img width="100%" alt="CAMERA–IMAGINE–ERNIE Project Structure" src="https://github.com/user-attachments/assets/63fe574c-2028-4918-b70b-389652bb1e98" />
 </p>
 
 <p align="center">
