@@ -244,9 +244,11 @@ An example of a successfully acquired MR signal using the ERNIE scanner is shown
 
 # 🖼️ Gradient System and Electronics Required for Image Generation
 
-Following the successful assembly of the magnet, magnetic field mapping, and MR signal acquisition, the next stage of ERNIE development involves the integration of the gradient system to enable spatial encoding and MRI image generation.
+Following the successful assembly of the magnet, magnetic field mapping, and MR signal acquisition, the next stage of ERNIE development involves the integration of the gradient system to enable spatial encoding and MRI image generation.\
 Examples of spin-echo images successfully acquired using the ERNIE scanner of a cylindrical olive-oil phantom containing two side-by-side cylindrical compartments and a strawberry are shown below.
 <img width="3662" height="2247" alt="figure5" src="https://github.com/user-attachments/assets/3149e6c8-3cfb-4de7-a4cf-32707a860898" />
+
+
 Figure: A cylindrical phantom containing two side-by-side cylindrical compartments and filled with olive oil (a), strawberry (b). Images obtained from the phantom (c) and from the strawberry (d). These images were acquired in the YZ plane.
 
 
