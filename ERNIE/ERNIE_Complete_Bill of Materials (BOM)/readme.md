@@ -246,6 +246,9 @@ An example of a successfully acquired MR signal using the ERNIE scanner is shown
 
 Following the successful assembly of the magnet, magnetic field mapping, and MR signal acquisition, the next stage of ERNIE development involves the integration of the gradient system to enable spatial encoding and MRI image generation.
 
+<img width="3662" height="2247" alt="figure5" src="https://github.com/user-attachments/assets/3149e6c8-3cfb-4de7-a4cf-32707a860898" />
+
+
 The IMAGINE/ERNIE scanner developed at the Canadian site uses the open-source [FHDO Gradient Power Amplifier (GPA-FHDO)](https://github.com/menkueclab/GPA-FHDO). The amplifier follows the original FHDO design, with selected components modified or substituted to meet the requirements of the IMAGINE/ERNIE scanner. These changes are reflected in the updated Bill of Materials (BOM) provided below.
 
 For detailed information on the original amplifier design, fabrication, assembly, operation, and testing procedures, please refer to the [GPA-FHDO GitHub repository](https://github.com/menkueclab/GPA-FHDO) and the [official GPA-FHDO documentation](https://gpa-fhdo.readthedocs.io/en/latest/).
